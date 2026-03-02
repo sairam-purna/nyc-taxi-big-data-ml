@@ -6,7 +6,7 @@ This project applies machine learning to NYC Yellow Taxi trip records from 2022 
 
 The module labs used Yellow Taxi data, but only a narrow slice of it, typically a single month or a small sample from a single year. This project uses the full 2022 and 2023 records, which together span 24 monthly parquet files and over 77 million rows. That is a fundamentally different scale and scope.
 
-Beyond size, the methodology here is also completely different. The labs used basic standalone scripts with no pipeline structure. This project builds a proper Bronze, Silver and Gold medallion architecture in Databricks, implements PySpark MLlib pipelines with StringIndexer, VectorAssembler and StandardScaler stages, applies CrossValidator for hyperparameter tuning and evaluates models with multiple metrics. None of that appeared in the lab exercises.
+Beyond size, the methodology here is also completely different. This project builds a proper Bronze, Silver and Gold medallion architecture in Databricks, implements PySpark MLlib pipelines with StringIndexer, VectorAssembler and StandardScaler stages, applies CrossValidator for hyperparameter tuning and evaluates models with multiple metrics.
 
 The research questions are also distinct. The labs demonstrated how algorithms work on a small sample. This project asks whether trip cost can be predicted at scale, how trips cluster by distance and spend behaviour, and how model performance holds across a full two year dataset with over 19 features. These are different problems with different engineering requirements.
 
